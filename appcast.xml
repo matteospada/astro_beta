@@ -3,14 +3,14 @@
     <channel>
         <title>Astro</title>
         <item>
-            <title>Version 339</title>
-            <pubDate>Fri, 04 Dec 2026 11:14:05 +0000</pubDate>
-            <sparkle:version>339</sparkle:version>
-            <sparkle:shortVersionString>2026.16.0</sparkle:shortVersionString>
+            <title>Version 340</title>
+            <pubDate>Fri, 04 Dec 2026 12:00:36 +0000</pubDate>
+            <sparkle:version>340</sparkle:version>
+            <sparkle:shortVersionString>2026.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <sparkle:criticalUpdate/>
             <sparkle:releaseNotesLink>https://tryastro.app/release_notes_beta</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/matteospada/astro_beta/releases/download/339/Astro.dmg" type="application/octet-stream" sparkle:edSignature="Tgq4or+Z2KtmHzudlpMBTFONSoNuilIE3ebCxQzafRoU9Lf5gMSg6G77NfFstyH4j1wBFOOVlOLAOr7OpPHyBQ==" length="17903084"
+            <enclosure url="https://github.com/matteospada/astro_beta/releases/download/340/Astro.dmg" type="application/octet-stream" sparkle:edSignature="Fm36x2UBSXaeUQzNUeM4kCg0ISpMhJXB2ZZLnURSl0mB9mmMCrP/38JvabQsxZIgKzyNaUU/4iKslwaYYRtqCA==" length="17903065"
  /> 
         </item>
     </channel>
